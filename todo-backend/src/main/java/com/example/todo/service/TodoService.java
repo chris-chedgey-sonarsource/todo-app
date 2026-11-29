@@ -53,4 +53,12 @@ public class TodoService {
     public void deleteTodo(Long id) {
         todoRepository.deleteById(id);
     }
+
+    /**
+     * Intended to be called only by TodoRepository (demo of an architecture violation:
+     * repository -> service is not allowed by sonar-architecture.json).
+     */
+    public void onTodoSaved(Todo todo) {
+        logger.info("Todo saved with id {}", todo.getId());
+    }
 }

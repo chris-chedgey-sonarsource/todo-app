@@ -6,15 +6,14 @@
       "label": "Todo backend layers",
       "description": "Layered architecture: controller -> service -> repository, with shared model and exception packages.",
       "groups": [
-        { "label": "controller", "patterns": ["com.example.todo.controller.*"] },
-        { "label": "service", "patterns": ["com.example.todo.service.*"] },
-        { "label": "repository", "patterns": ["com.example.todo.repository.*"] },
-        { "label": "model", "patterns": ["com.example.todo.model.*"] },
-        { "label": "exception", "patterns": ["com.example.todo.exception.*"] }
+        { "label": "controller", "patterns": ["com.example.todo.controller.**"] },
+        { "label": "service", "patterns": ["com.example.todo.service.**"] },
+        { "label": "repository", "patterns": ["com.example.todo.repository.**"] },
+        { "label": "model", "patterns": ["com.example.todo.model.**"] },
+        { "label": "exception", "patterns": ["com.example.todo.exception.**"] }
       ],
       "constraints": [
         { "from": "controller", "to": "service" },
-        { "from": "controller", "to": "model" },
         { "from": "controller", "to": "exception" },
         { "from": "service", "to": "repository" },
         { "from": "service", "to": "model" },
