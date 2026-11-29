@@ -1,0 +1,10 @@
+datasource:
+  driver-class-name: com.amazon.redshift.jdbc.Driver
+  jdbcUrl: jdbc:redshift://localhost:5439/mio
+  username: mio_username
+  password: mio_pwd    # <-- Flagged by yaml:S2068
+  dialect: org.hibernate.dialect.MySQL55Dialect
+aws:                  # <-- Secrets Manager Config!
+  secret:
+    enabled: true      # <-- DYNAMIC INJECTION AT RUNTIME
+    name: ${AWS_SECRETS_NAME}

@@ -1,0 +1,21 @@
+// Static scan demo only. These are Sonar analyzer test fixtures, not live credentials.
+plugins {
+    id 'java'
+}
+
+repositories {
+    maven {
+        url = uri('https://repo.example.invalid/maven')
+        credentials {
+            username = 'build-user'
+            // Expected: secrets:S6689 (GitHub token), not the generic password rule.
+            password = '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'
+        }
+    }
+}
+
+ext {
+    // Expected: secrets:S6290 (AWS secret access key).
+    awsSecretAccessKey = 'kHeUAwnSUizTWpSbyGAz4f+As5LshPIjvtpswqGb'
+}
+

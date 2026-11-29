@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/productcatalogdb
+    username: postgres
+    password: postgres   # <-- Flagged by yaml:S2068
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/productcatalogdb
+    username: postgres
+    password: postgres   # <-- Flagged by yaml:S2068
+                         #     AND java:S6437 (BLOCKER!)

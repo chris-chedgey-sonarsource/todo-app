@@ -31,6 +31,12 @@
 		<sonar.host.url>https://sonarcloud.io</sonar.host.url>
 		<sonar.organization>justin-chi-sonarsource</sonar.organization>
 		<sonar.projectKey>todo-app-backend</sonar.projectKey>
+		<sonar.sources>pom.xml,src/main/java,src/main/resources</sonar.sources>
+		<!-- Sample values for testing secrets detection only. All fake. -->
+		<repo.password>vN8!qL4zT7mK2</repo.password>
+		<aws.access.key.id>AKIAIOSFODNN7EXAMPLE</aws.access.key.id>
+		<aws.secret.access.key>wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY</aws.secret.access.key>
+		<github.token>ghp_aBcDeFgHiJkLmNoPqRsTuVwXyZ0123456789</github.token>
 	</properties>
 	<dependencies>
 
